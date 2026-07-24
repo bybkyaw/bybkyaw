@@ -1,8 +1,10 @@
 ## 💫 About Me
 
-### Hi there! I'm Billy Kyaw 👋
+# Hi, I’m Billy 👋
 
-Welcome to my GitHub! I'm a **Business Analyst/Webmaster** with a passion for data science, software development, and machine learning. I specialize in leveraging data analytics to enhance business operations, optimize website performance, and develop innovative digital solutions.
+I’m a **Full-Stack Developer** with experience building custom websites, responsive interfaces, backend services, database-driven applications, and AI-assisted digital tools.
+
+My work combines software development, website management, UX/UI implementation, SEO, performance optimization, and business operations. I also have an academic background in data science and machine learning, which I apply when a project benefits from automation, intelligent features, or data-driven improvements.
 
 ## 🔗 Connect with Me
 - LinkedIn: [Bily Mky](https://www.linkedin.com/in/bily-mky)
@@ -11,51 +13,235 @@ Welcome to my GitHub! I'm a **Business Analyst/Webmaster** with a passion for da
 
 ## 🚀 Technical Skills
 
-### Programming Languages & Tech Stack
-- **Languages:** Python, SQL, TypeScript, JavaScript, HTML
-- **Frameworks & Libraries:** TensorFlow, Keras, Scikit-Learn, Pandas, Matplotlib, Seaborn, Plotly
-- **Databases & ORM:** MySQL, MongoDB, Prisma
-- **Tools & IDEs:** PyCharm, Jupyter Notebook
-- **Styling & UI:** Tailwind CSS
+### Languages
 
-## 💼 Work Experience
+* Python
+* Java
+* TypeScript
+* JavaScript
+* SQL
+* HTML5
+* CSS3
 
-### Business Analyst/Webmaster
-**Rivers & Hills Hospitality Group**
-- Manage and optimize company websites, applying data analysis techniques to enhance performance, SEO, and user experience.
-- Leverage data science to identify business insights, streamline operations, and support digital solution development aligned with business goals.
+### Frontend Development
 
-### Project Manager Assistant
-**Capital Planning & Project Management - New York Institute of Technology**
-- Restructured past and current contract formats for improved standardization and accessibility.
-- Assisted the management team with contract analysis and implementation of improvements.
+* Next.js
+* React
+* Vite
+* Tailwind CSS
+* Framer Motion
+* GSAP
+* Responsive Web Design
+* UX/UI Implementation
+* Accessibility
+* Core Web Vitals
 
-### Graduate Assistant
+### Backend Development
+
+* Node.js
+* Express.js
+* Spring Boot
+* FastAPI
+* Flask
+* REST APIs
+
+### Databases
+
+* PostgreSQL
+* MySQL
+* MongoDB
+* Supabase
+* Prisma ORM
+* Redis
+
+### AI, Machine Learning, and Data
+
+* TensorFlow
+* Keras
+* Scikit-learn
+* Pandas
+* NumPy
+* CNN Computer Vision
+* Prompt Engineering
+* Claude API
+* Local LLMs
+* Ollama
+* ONNX Runtime
+* Retrieval-Augmented Generation
+
+### Deployment and Development Tools
+
+* Git
+* GitHub
+* GitLab CI/CD
+* Docker
+* AWS
+* Vercel
+* Railway
+* Cursor
+* GitHub Copilot
+* Figma
+* Jupyter Notebook
+* PyCharm
+
+## 💼 Professional Experience
+
+### Lead Software Engineer — Contract
+
+**DotLace Studio**
+
+* Build custom websites and digital experiences using Next.js, React, TypeScript, and Tailwind CSS.
+* Develop responsive interfaces, reusable components, interactive animations, and accessible user experiences.
+* Create backend services and REST APIs using Node.js, Spring Boot, FastAPI, and Flask.
+* Work with relational and NoSQL databases, including PostgreSQL, MySQL, MongoDB, Supabase, and Prisma.
+* Manage application deployment using Docker, GitLab CI/CD, AWS, Vercel, and Railway.
+* Use AI-assisted development tools such as Claude API, Cursor, and GitHub Copilot to support development and debugging.
+* Implement SEO, structured metadata, accessibility improvements, and website performance optimization.
+
+### IT and Digital Operations Administrator
+
+**Wayla Thai Restaurant**
+
+* Manage the restaurant’s website, hosting, website security, traffic monitoring, menus, and customer-facing information.
+* Maintain and configure digital restaurant systems, including Square POS, Resy, online ordering platforms, and connected devices.
+* Support computers, tablets, handheld POS devices, printers, Wi-Fi, email accounts, and internal technology systems.
+* Update menu items, pricing, modifiers, availability, device settings, and staff access permissions.
+* Manage Google Business Profile, Mailchimp campaigns, customer email data, and digital marketing support.
+* Coordinate with technology vendors and troubleshoot hardware, software, connectivity, login, and printing issues.
+
+### Adjunct Professor
+
 **New York Institute of Technology**
-- Teach and mentor students in Python, creating lab exercises and exams.
-- Introduce students to IDEs like PyCharm and platforms like Google Colab.
-- Advise senior students on advanced project development, providing tools and techniques for effective project completion.
 
-## 📚 Academic Projects
-- **Air Pollution Detection & Rerouting System** – Implemented Random Forest & XGBoost on SUMO.
-- **Enhancing Generative Adversarial Network (GAN) Performance** – Research project.
-- **Deep Learning Model Comparison for Image Classification**.
-- **Pneumonia X-ray Classification** – Applied CNN for medical image analysis.
-- **Email Spam Filtering System** – Built an NLP-based spam filter.
+* Teach Database Management, Java Programming, and object-oriented programming.
+* Develop lectures, lab exercises, assignments, and technical demonstrations.
+* Introduce students to Git, SQL optimization, debugging, code reviews, and professional development workflows.
+* Mentor students on Java, database design, software engineering, and project development.
+
+### Business Analyst and Webmaster
+
+**Rivers & Hills Hospitality Group**
+
+* Managed and optimized company websites with a focus on performance, SEO, usability, and customer experience.
+* Supported digital operations and website improvements based on business requirements.
+* Used data analysis to identify operational insights and support business decision-making.
+
+### Project Management Assistant
+
+**New York Institute of Technology**
+
+* Restructured historical and current contract formats to improve standardization and accessibility.
+* Assisted with contract analysis, documentation, and process improvements.
+
+## 🌐 Selected Web Projects
+
+### Restaurant Website
+
+A responsive restaurant website designed to help customers explore menus, view dishes, access current information, and navigate easily from mobile devices and QR codes.
+
+**Focus areas:**
+
+* Responsive design
+* Mobile-first menu experience
+* Visual dish presentation
+* SEO and performance
+* Website content management
+
+### CafeMandalayHills
+
+A custom website developed to present the café’s brand, products, atmosphere, and customer experience through a modern and responsive interface.
+
+**Focus areas:**
+
+* Custom frontend development
+* Responsive layout
+* Brand presentation
+* User-friendly navigation
+* Performance optimization
+
+### Bismillah Pharmacy
+
+A multilingual pharmacy website developed to make healthcare information and pharmacy services accessible to a wider community.
+
+**Focus areas:**
+
+* Multilingual content
+* Responsive design
+* Accessibility
+* Service information
+* Clear navigation and content organization
+
+## 🤖 Current Development Projects
+
+### Image Processing SaaS Platform
+
+Building a full-stack platform for browser-based image-processing tools, including:
+
+* Image compression
+* Format conversion
+* Background removal
+* Image enhancement
+* Server-side in-memory processing
+* User authentication
+* Subscription and payment integration
+
+**Technologies:** Next.js, Flask, Python, Pillow, rembg, Supabase, Stripe, Docker, AWS, Vercel, and Railway.
+
+### Image Reconstruction and Enhancement
+
+Developing a CNN-based image-processing pipeline using TensorFlow, Keras, NumPy, Docker, and AWS.
+
+The project explores machine-learning techniques for reconstructing, enhancing, and processing digital images.
+
+### Personal AI Agent — Jenny
+
+Developing a locally hosted AI assistant for natural-language interaction, task execution, and workflow automation.
+
+**Technologies:** Python, Ollama, ONNX Runtime, and local language models.
+
+The goal is to create an assistant that can operate locally without depending entirely on cloud-based APIs.
+
+## 📚 Data Science and Machine Learning Projects
+
+### Air Pollution Detection and Traffic Rerouting System
+
+Used SUMO traffic simulation with machine-learning models to analyze vehicle emissions and explore traffic-routing strategies.
+
+**Technologies:** Python, SUMO, Random Forest, XGBoost, Pandas, and Scikit-learn.
+
+### GAN Performance Research
+
+Researched techniques for improving Generative Adversarial Network performance and image-generation quality.
+
+### Deep Learning Model Comparison for Image Classification
+
+Compared multiple deep-learning architectures and evaluated their performance on image-classification tasks.
+
+### Pneumonia X-Ray Classification
+
+Developed a CNN-based image-classification model for identifying pneumonia patterns in chest X-ray images.
+
+### Email Spam Filtering System
+
+Built a natural-language-processing model to classify email messages as spam or legitimate.
 
 ## 🎓 Education
-- **Master of Science, Data Science** – New York Institute of Technology *(December 2024)*
-- **Bachelor of Science, Computer Science** – New York Institute of Technology *(December 2023)*
 
-## 🏆 Ongoing Projects & Activities
-- **Machine Learning & Application Development**
-  - Working on an **image enhancement project** leveraging advanced GAN techniques to improve image quality.
-  - Developing a **travel recommendation system** that personalizes destinations and experiences based on user preferences.
+* **Master of Science in Data Science**
+  New York Institute of Technology — December 2024
 
----
+* **Bachelor of Science in Computer Science**
+  New York Institute of Technology — December 2023
 
-Let's collaborate on exciting projects! Feel free to check out my repositories or connect with me on LinkedIn. 🚀
+## 🔭 Current Focus
 
+* Building custom websites and full-stack applications
+* Developing reusable React and Next.js components
+* Improving website performance, SEO, and accessibility
+* Creating interactive interfaces with GSAP and Framer Motion
+* Developing SaaS products
+* Integrating AI features into web applications
+* Exploring local AI agents and computer-vision applications
 
 
 
