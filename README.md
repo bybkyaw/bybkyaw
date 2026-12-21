@@ -98,17 +98,6 @@ My work combines software development, website management, UX/UI implementation,
 * Use AI-assisted development tools such as Claude API, Cursor, and GitHub Copilot to support development and debugging.
 * Implement SEO, structured metadata, accessibility improvements, and website performance optimization.
 
-### IT and Digital Operations Administrator
-
-**Wayla Thai Restaurant**
-
-* Manage the restaurant’s website, hosting, website security, traffic monitoring, menus, and customer-facing information.
-* Maintain and configure digital restaurant systems, including Square POS, Resy, online ordering platforms, and connected devices.
-* Support computers, tablets, handheld POS devices, printers, Wi-Fi, email accounts, and internal technology systems.
-* Update menu items, pricing, modifiers, availability, device settings, and staff access permissions.
-* Manage Google Business Profile, Mailchimp campaigns, customer email data, and digital marketing support.
-* Coordinate with technology vendors and troubleshoot hardware, software, connectivity, login, and printing issues.
-
 ### Adjunct Professor
 
 **New York Institute of Technology**
@@ -118,13 +107,14 @@ My work combines software development, website management, UX/UI implementation,
 * Introduce students to Git, SQL optimization, debugging, code reviews, and professional development workflows.
 * Mentor students on Java, database design, software engineering, and project development.
 
-### Business Analyst and Webmaster
+### IT and Digital Operations Administrator and Consultant
 
-**Rivers & Hills Hospitality Group**
-
-* Managed and optimized company websites with a focus on performance, SEO, usability, and customer experience.
-* Supported digital operations and website improvements based on business requirements.
-* Used data analysis to identify operational insights and support business decision-making.
+* Manage the restaurant’s website, hosting, website security, traffic monitoring, menus, and customer-facing information.
+* Maintain and configure digital restaurant systems, including Square POS, Resy, online ordering platforms, and connected devices.
+* Support computers, tablets, handheld POS devices, printers, Wi-Fi, email accounts, and internal technology systems.
+* Update menu items, pricing, modifiers, availability, device settings, and staff access permissions.
+* Manage Google Business Profile, Mailchimp campaigns, customer email data, and digital marketing support.
+* Coordinate with technology vendors and troubleshoot hardware, software, connectivity, login, and printing issues.
 
 ### Project Management Assistant
 
@@ -132,58 +122,6 @@ My work combines software development, website management, UX/UI implementation,
 
 * Restructured historical and current contract formats to improve standardization and accessibility.
 * Assisted with contract analysis, documentation, and process improvements.
-
-## 🌐 Selected Web Projects
-
-### Restaurant Website
-
-A responsive restaurant website designed to help customers explore menus, view dishes, access current information, and navigate easily from mobile devices and QR codes.
-
-**Focus areas:**
-
-* Responsive design
-* Mobile-first menu experience
-* Visual dish presentation
-* SEO and performance
-* Website content management
-
-### CafeMandalayHills
-
-A custom website developed to present the café’s brand, products, atmosphere, and customer experience through a modern and responsive interface.
-
-**Focus areas:**
-
-* Custom frontend development
-* Responsive layout
-* Brand presentation
-* User-friendly navigation
-* Performance optimization
-
-### Bismillah Pharmacy
-
-A multilingual pharmacy website developed to make healthcare information and pharmacy services accessible to a wider community.
-
-**Focus areas:**
-
-* Multilingual content
-* Responsive design
-* Accessibility
-* Service information
-* Clear navigation and content organization
-
-## 🤖 Current Development Projects
-
-### Image Processing SaaS Platform
-
-Building a full-stack platform for browser-based image-processing tools, including:
-
-* Image compression
-* Format conversion
-* Background removal
-* Image enhancement
-* Server-side in-memory processing
-* User authentication
-* Subscription and payment integration
 
 **Technologies:** Next.js, Flask, Python, Pillow, rembg, Supabase, Stripe, Docker, AWS, Vercel, and Railway.
 
