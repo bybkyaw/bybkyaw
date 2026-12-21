@@ -2,7 +2,7 @@
 
 # Hi, I’m Billy 👋
 
-I’m a **Full-Stack Developer** with experience building custom websites, responsive interfaces, backend services, database-driven applications, and AI-assisted digital tools.
+I’m a **Full-Stack Developer & Retrival & Reasoning Engineer at Dotlace Studio ** with experience building custom websites, responsive interfaces, backend services, database-driven applications, and AI-assisted digital tools.
 
 My work combines software development, website management, UX/UI implementation, SEO, performance optimization, and business operations. I also have an academic background in data science and machine learning, which I apply when a project benefits from automation, intelligent features, or data-driven improvements.
 
